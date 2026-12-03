@@ -1,0 +1,79 @@
+.draft-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-block: 24px 16px;
+}
+.draft-heading h1 {
+  font-size: clamp(1.9rem, 4vw, 2.65rem);
+  letter-spacing: -.045em;
+  line-height: 1.15;
+  margin-bottom: 4px;
+}
+#quote-export-status { margin-bottom: 10px; }
+.quote-layout {
+  display: grid;
+  grid-template-columns: minmax(250px, 1fr) minmax(0,1.6fr);
+  align-items: start;
+  gap: 16px;
+}
+.quote-edit-group { border: 1px solid var(--line); border-radius: 8px; padding: 9px; }
+.quote-edit-group summary { cursor: pointer; font-weight: 740; }
+.quote-edit-group > :is(label, .cols, .note, .actions) { margin-top: 8px; }
+.quote-cost-group { background: #f7f9fd; }
+.quote-cost-group .cols { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.quote-cost-group .btn { padding-inline: 9px; min-height: 35px; font-size: .82rem; }
+.quote-paper {
+  --paper-heading: #ff9556;
+  --paper-text: #fff7e7;
+  --paper-muted: #d3dfef;
+  --paper-rule: #526483;
+  --paper-panel: #152b4b;
+  min-width: 0;
+  container-type: inline-size;
+  color: var(--paper-text);
+  overflow-wrap: anywhere;
+  display: grid;
+  gap: 13px;
+}
+.quote-page {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-height: 141cqw;
+  background: #102541;
+}
+.quote-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; z-index: -1; }
+.quote-body-content { padding: 6.7% 7.3% 8%; font-size: clamp(.75rem, 2.35cqw, .94rem); line-height: 1.45; }
+.quote-mark {
+  display: flex;
+  align-items: center;
+  gap: .8em;
+  font-weight: 770;
+  padding-bottom: .8em;
+  border-bottom: 1px solid var(--paper-rule);
+  text-transform: uppercase;
+  letter-spacing: .065em;
+}
+.quote-mark img { width: 5.1em; height: auto; }
+.quote-label { color: var(--paper-heading); font-size: .83em; font-weight: 720; text-transform: uppercase; margin: 1.05em 0 .34em; }
+.quote-body-content h2 { font-size: clamp(1.38rem, 5cqw, 2.28rem); line-height: 1.17; }
+.quote-body-content h3 { color: var(--paper-heading); font-size: 1.14em; margin: 1.02em 0 .38em; }
+.quote-meta, .quote-columns { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: .55em 1.1em; }
+.quote-meta, .quote-columns, .quote-highlight { background: var(--paper-panel); padding: .68em .8em; }
+.quote-meta { margin-block: .95em 1em; }
+.quote-columns .quote-entry:only-child { grid-column: 1 / -1; }
+.quote-stack { border-top: 1px solid var(--paper-rule); padding-top: .4em; }
+.quote-entry + .quote-entry { margin-top: .35em; }
+.quote-meta .quote-entry, .quote-columns .quote-entry { margin-top: 0; }
+.quote-key { color: var(--paper-heading); font-size: .88em; display: block; margin-bottom: .14em; }
+.quote-text { white-space: pre-line; }
+.quote-total { background: var(--paper-panel); border-top: 1px solid var(--paper-heading); padding: .65em .8em; margin-top: 1.45em; }
+.quote-total span { display: block; color: var(--paper-heading); font-size: .88em; font-weight: 720; text-transform: uppercase; }
+.quote-total strong { font-size: 1.36em; }
+.quote-footer { margin-top: 1.8em; color: var(--paper-muted); font-size: .75em; }
+@media (max-width: 690px) {
+  .quote-layout { grid-template-columns: 1fr; }
+}

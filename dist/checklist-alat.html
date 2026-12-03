@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#161d29">
+  <title>Beast Studio · Checklist Alat Produksi</title>
+  <link rel="icon" href="assets/beast.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="gear.css">
+  <script src="gear.js" type="module"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="frame top-inner">
+      <a class="brand" href="./" aria-label="Beast Studio, halaman awal">
+        <img src="assets/beast.png" width="105" height="25" alt=""><span>STUDIO</span>
+      </a>
+      <nav aria-label="Menu utama"><a href="brief-klien.html">Penawaran</a></nav>
+    </div>
+  </header>
+  <main class="frame gear-main">
+    <section class="gear-hero" aria-labelledby="gear-title">
+      <h1 id="gear-title">Checklist alat produksi</h1>
+      <p>Centang alat, sesuaikan jumlah, lalu unduh daftar untuk tim produksi.</p>
+    </section>
+    <form id="gear-form" class="gear-layout">
+      <aside class="panel gear-project">
+        <h2>Detail proyek</h2>
+        <label>Nama proyek<input name="project" maxlength="100" placeholder="Misalnya Grand Opening Surabaya" required></label>
+        <label>Tanggal produksi<input name="shoot" type="date"></label>
+        <label>PIC alat <span class="optional">(opsional)</span><input name="pic" maxlength="80" autocomplete="name"></label>
+        <label>Catatan untuk tim <span class="optional">(opsional)</span><textarea name="notes" maxlength="300" rows="2"></textarea></label>
+        <div class="gear-summary">
+          <output id="gear-count" aria-live="polite">0 jenis dipilih</output>
+          <p class="gear-hint">PDF memuat alat terpilih, jumlah, serta kotak cek keluar dan kembali.</p>
+          <button id="gear-download" class="button primary" type="submit" disabled>Unduh PDF</button>
+          <p id="gear-status" class="gear-hint" role="status"></p>
+        </div>
+      </aside>
+      <section class="gear-picker" aria-labelledby="gear-picker-title">
+        <div class="panel gear-toolbar">
+          <h2 id="gear-picker-title">Pilih alat</h2>
+          <label>Cari nama atau kategori<input id="gear-search" type="search" placeholder="Misalnya FX3, Lexar, atau lighting" autocomplete="off"></label>
+          <div class="gear-actions">
+            <button id="gear-select-all" class="button secondary" type="button">Centang semua</button>
+            <button id="gear-clear" class="button secondary" type="button" disabled>Kosongkan pilihan</button>
+          </div>
+        </div>
+        <p id="gear-empty" class="gear-hint" hidden>Tidak ada alat yang cocok dengan pencarian ini.</p>
+        <div id="gear-categories"></div>
+      </section>
+    </form>
+  </main>
+</body>
+</html>

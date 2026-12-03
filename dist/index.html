@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#161d29">
+  <meta name="description" content="Susun brief produksi video Beast Studio dan buat draf penawaran.">
+  <meta property="og:title" content="Beast Studio · Demo Brief Video">
+  <meta property="og:description" content="Coba susun brief produksi video dari HP.">
+  <title>Beast Studio · Demo Brief Video</title>
+  <link rel="icon" href="assets/beast.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="brief.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="frame top-inner">
+      <a class="brand" href="#awal" aria-label="Beast Studio, halaman awal">
+        <img src="assets/beast.png" width="105" height="25" alt="">
+        <span>STUDIO</span>
+      </a>
+      <nav aria-label="Menu utama">
+        <a href="#brief">Isi brief</a>
+        <a href="checklist-alat.html">Checklist alat</a>
+      </nav>
+    </div>
+  </header>
+  <main class="frame" id="awal">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="tag">BEAST STUDIO</p>
+        <h1 id="page-title">Mulai proyek<br>videomu.</h1>
+        <p>Mulai dari brief singkat atau isi detail produksi untuk langsung membuat draf penawaran.</p>
+        <a class="button primary" href="brief-klien.html">Buka form lengkap</a>
+      </div>
+      <aside class="example" aria-label="Contoh brief">
+        <p class="eyebrow">CONTOH BRIEF</p>
+        <h2>Company Profile</h2>
+        <p>Video pengenalan perusahaan untuk website dan presentasi.</p>
+        <dl>
+          <div><dt>Output</dt><dd>1 video utama</dd></div>
+          <div><dt>Durasi</dt><dd>2–3 menit</dd></div>
+          <div><dt>Lokasi</dt><dd>Surabaya</dd></div>
+        </dl>
+        <button class="button ghost" type="button" data-fill-example>Pakai contoh ini</button>
+      </aside>
+    </section>
+
+    <section id="brief" class="brief-section" aria-labelledby="brief-title">
+      <div class="intro">
+        <h2 id="brief-title">Mulai dari brief singkat</h2>
+        <p>Masukkan kebutuhan klien, lalu periksa dan lengkapi draf penawaran.</p>
+      </div>
+
+      <div class="columns">
+        <form id="brief-form" class="panel">
+          <div class="field-row">
+            <label for="service">Jenis video
+              <select id="service" name="service" required>
+                <option value="">Pilih layanan</option>
+                <option>Company Profile</option>
+                <option>Aftermovie</option>
+                <option>Opening Store / Grand Opening</option>
+                <option>Travel Video</option>
+                <option>Campaign Video</option>
+                <option>Video Reels</option>
+                <option>Video TikTok</option>
+                <option>Storytelling</option>
+                <option>Digital Ads</option>
+                <option>Creative Video Event</option>
+                <option>Editing atau subtitle</option>
+                <option>Belum yakin</option>
+              </select>
+            </label>
+            <label for="target">Target selesai <span class="optional">Opsional</span>
+              <input id="target" name="target" type="date">
+            </label>
+          </div>
+          <div class="field-row">
+            <label for="client">Nama atau perusahaan
+              <input id="client" name="client" autocomplete="organization" maxlength="100" placeholder="Contoh Perusahaan" required>
+            </label>
+            <label for="quantity">Jumlah video
+              <input id="quantity" name="quantity" type="number" min="1" max="20" step="1" value="1" required>
+            </label>
+          </div>
+          <label for="details">Ceritakan kebutuhanmu
+            <textarea id="details" name="details" rows="4" maxlength="650" required placeholder="Misalnya jumlah video, durasi, tujuan, dan lokasi produksi."></textarea>
+          </label>
+          <div class="actions">
+            <button class="button primary" type="submit">Buat draf penawaran</button>
+            <button class="button secondary" type="button" data-fill-example>Isi dengan contoh</button>
+          </div>
+          <p class="micro">Data demo diproses di browser ini.</p>
+          <p id="form-status" class="message" role="status"></p>
+        </form>
+
+        <aside class="panel next">
+          <h3>Yang akan tampil</h3>
+          <ol>
+            <li>Ringkasan jenis video, output, dan jadwal yang kamu isi.</li>
+            <li>Draf penawaran dengan satu total yang bisa kamu atur.</li>
+            <li>Opsi simpan penawaran sebagai PDF.</li>
+          </ol>
+        </aside>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="frame footer">
+    <span>Beast Studio · Surabaya</span>
+  </footer>
+</body>
+</html>
