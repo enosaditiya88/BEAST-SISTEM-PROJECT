@@ -41,8 +41,8 @@
       <h1>Minta penawaran video</h1>
       <p>Ceritakan video yang kamu butuhkan. Tim Beast akan meninjau brief dan menghubungimu lewat email.</p>
     </section>
-    <form id="intake" name="brief-produksi" method="POST" action="/terima-kasih.html" data-netlify="true" netlify-honeypot="website">
-      <input type="hidden" name="form-name" value="brief-produksi">
+    <form id="intake" name="brief-produksi" method="POST" action="/api/brief">
+      <input type="hidden" name="submission">
       <label hidden>Website<input name="website" tabindex="-1" autocomplete="off"></label>
       <section class="card" aria-labelledby="project-title">
         <h2 id="project-title">Proyek dan hasil akhir</h2>
@@ -152,6 +152,7 @@
   <footer class="frame">Beast Studio · Surabaya</footer>
   <script>
     const intake = document.querySelector('#intake');
+    intake.elements.submission.value = crypto.randomUUID?.() || '';
     function updateOptions() {
       const gopro = intake.querySelector('[name="gear"][value="GoPro"]').checked;
       const meals = intake.elements.meal.value === 'Beast yang mengurus';
