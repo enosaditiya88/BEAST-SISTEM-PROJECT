@@ -1,169 +1,28 @@
 <!doctype html>
 <html lang="id">
 <head>
-  <base target="_top">
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>Beast Studio · Brief Produksi Video</title>
-  <link rel="icon" href="/beast.png" type="image/png">
-  <style>
-    :root{font:16px/1.55 system-ui,sans-serif;color:#222c3c;background:#f5f5f2;--navy:#202a3a;--orange:#ae3c23;--line:#d7dce2;--muted:#566175}
-    *,*::before,*::after{box-sizing:border-box}[hidden]{display:none!important}
-    body,h1,h2,p{margin:0}button,input,select,textarea{font:inherit}
-    button{cursor:pointer}a{color:inherit}:focus-visible{outline:3px solid #3165b1;outline-offset:3px}
-    .frame{width:min(890px,calc(100% - 32px));margin-inline:auto}
-    .top{background:var(--navy);color:white;padding-block:16px}
-    .brand{letter-spacing:.05em;font-weight:800}.brand b{color:#ff7957;font-weight:950;letter-spacing:-.05em;font-size:1.3rem;margin-right:5px}
-    .hero{display:grid;gap:12px;background:#263247;color:white;padding:clamp(24px,6vw,55px);border-radius:14px;margin-block:22px 16px}
-    .hero h1{font-size:clamp(2rem,6vw,4rem);line-height:1;letter-spacing:-.055em}.hero p{max-width:48ch;color:#e1e7f2}
-    form{display:grid;gap:12px}.card{background:white;border:1px solid var(--line);border-radius:12px;padding:clamp(15px,3vw,24px);display:grid;gap:12px;min-width:0}
-    h2{font-size:1.25rem;line-height:1.2;letter-spacing:-.025em}
-    .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-    label{display:grid;gap:5px;font-weight:720;min-width:0}
-    input:not([type=checkbox]):not([type=radio]),select,textarea{min-height:43px;padding:8px 9px;border:1px solid #a9b2c2;border-radius:7px;width:100%;min-width:0;background:white;color:#222c3c}
-    textarea{resize:vertical;min-height:84px}fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-weight:720;padding:0;margin-bottom:6px}
-    .choices{display:flex;flex-wrap:wrap;gap:6px}
-    .choices label{display:inline-flex;align-items:center;gap:6px;border:1px solid #a9b2c2;border-radius:7px;background:#f8f9fb;padding:7px 10px;font-size:.93rem;cursor:pointer}
-    .choices input{width:15px;height:15px;accent-color:var(--orange);margin:0}
-    .actions{display:flex;flex-wrap:wrap;gap:8px}
-    .btn{min-height:43px;padding:8px 14px;border-radius:8px;border:1px solid #aeb8c6;background:#fff;color:#222c3c;font-weight:760}
-    .btn.primary{background:var(--orange);border-color:var(--orange);color:white}.btn:disabled{opacity:.55;cursor:default}
-    .note{color:var(--muted);font-size:.875rem}
-    footer{color:var(--muted);font-size:.875rem;padding-block:19px 28px}
-    @media(max-width:520px){.cols{grid-template-columns:1fr}.hero{margin-top:13px}}
-  </style>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#222b3b">
+  <meta name="description" content="Beast Studio, studio produksi video di Surabaya. Isi brief untuk company profile, campaign atau dokumentasi event. Tim produksi dapat menyiapkan checklist alat.">
+  <title>Beast Studio · Produksi Video Surabaya</title>
+  <link rel="icon" href="/beast.png"><link rel="stylesheet" href="/studio.css">
 </head>
 <body>
-  <header class="top"><div class="frame brand"><img src="/beast.png" width="99" alt="Beast" style="vertical-align:middle;margin-right:8px"> STUDIO</div></header>
-  <main class="frame">
-    <section class="hero">
-      <h1>Minta penawaran video</h1>
-      <p>Ceritakan video yang kamu butuhkan. Tim Beast akan meninjau brief dan menghubungimu lewat email.</p>
-    </section>
-    <form id="intake" name="brief-produksi" method="POST" action="/terima-kasih.html" data-netlify="true" netlify-honeypot="website">
-      <input type="hidden" name="form-name" value="brief-produksi">
-      <label hidden>Website<input name="website" tabindex="-1" autocomplete="off"></label>
-      <section class="card" aria-labelledby="project-title">
-        <h2 id="project-title">Proyek dan hasil akhir</h2>
-        <div class="cols">
-          <label>Jenis proyek<select name="project" required>
-              <option value="">Pilih jenis proyek</option>
-              <optgroup label="Event dan dokumentasi">
-                <option>Event / Aftermovie</option>
-                <option>Opening Store / Grand Opening</option>
-                <option>Brand Activation / Pop-up</option>
-                <option>Konferensi / Seminar</option>
-                <option>Pameran / Trade Show</option>
-                <option>Konser / Festival</option>
-                <option>Olahraga / Kompetisi</option>
-                <option>Live Streaming / Multi-camera</option>
-              </optgroup>
-              <optgroup label="Perusahaan dan institusi">
-                <option>Company Profile</option>
-                <option>Profil Pabrik / Fasilitas</option>
-                <option>Wawancara / Profil Tokoh</option>
-                <option>Testimoni / Studi Kasus</option>
-                <option>CSR / Social Impact</option>
-                <option>Employer Branding / Rekrutmen</option>
-                <option>Edukasi / Training</option>
-              </optgroup>
-              <optgroup label="Iklan dan konten digital">
-                <option>Campaign / Iklan</option>
-                <option>Brand Film / Storytelling</option>
-                <option>Digital Ads / TV Commercial</option>
-                <option>Peluncuran Produk</option>
-                <option>Demo Produk / Explainer</option>
-                <option>Reels / TikTok</option>
-                <option>Konten Kreator / UGC</option>
-                <option>Podcast / Video Talk Show</option>
-              </optgroup>
-              <optgroup label="Travel, tempat dan budaya">
-                <option>Travel Video</option>
-                <option>Promosi Destinasi Wisata</option>
-                <option>Hotel / Resort</option>
-                <option>Museum / Heritage</option>
-                <option>Properti / Video Tour</option>
-              </optgroup>
-              <optgroup label="Film, musik dan pascaproduksi">
-                <option>Film / Dokumenter</option>
-                <option>Film Pendek</option>
-                <option>Video Musik</option>
-                <option>Behind the Scenes (BTS)</option>
-                <option>Editing / Subtitle</option>
-                <option>Motion Graphics / Animasi</option>
-              </optgroup>
-              <option>Lainnya</option>
-            </select></label>
-          <label>Video dipakai untuk<select name="purpose" required>
-              <option value="">Pilih tujuan</option>
-              <option>Media sosial</option>
-              <option>Website / Presentasi</option>
-              <option>Dokumentasi event</option>
-              <option>Iklan / Campaign</option>
-              <option>Promosi tempat / destinasi</option>
-              <option>Pameran / Instalasi</option>
-              <option>Pelatihan / Komunikasi internal</option>
-              <option>Distribusi film</option>
-              <option>Lainnya / Belum tahu</option>
-            </select></label>
-        </div>
-        <div class="cols">
-          <label>Durasi video final<select name="duration" required><option value="">Pilih durasi</option><option>Di bawah 1 menit</option><option>1–3 menit</option><option>4–8 menit</option><option>Lebih dari 8 menit</option><option>Butuh rekomendasi</option></select></label>
-          <label>Target selesai <input name="deadline" type="date"></label>
-        </div>
-        <label>Jumlah video final <input name="outputs" type="number" min="1" max="100" placeholder="Opsional"></label>
-        <label>Nama acara atau penjelasan singkat <textarea name="notes" maxlength="500" rows="3" placeholder="Misalnya peluncuran produk, hasil yang diinginkan, atau kebutuhan khusus."></textarea></label>
-      </section>
-      <section class="card" aria-labelledby="production-title">
-        <h2 id="production-title">Produksi dan kamera</h2>
-        <div class="cols">
-          <label>Hari produksi di lokasi<select name="days" required><option value="">Pilih hari produksi</option><option value="0">0 hari, editing saja</option><option value="1">1 hari</option><option value="2">2 hari</option><option value="3">3 hari</option><option value="4">4 hari</option><option value="5">5 hari</option><option value="unknown">Butuh rekomendasi</option></select></label>
-          <label>Jumlah lokasi <input name="locations" type="number" min="0" max="40" placeholder="Opsional"></label>
-        </div>
-        <label>Kota atau venue <input name="venue" maxlength="110" placeholder="Opsional"></label>
-        <fieldset><legend>Jumlah kamera utama</legend><div class="choices">
-          <label><input type="radio" name="setup" value="Single cam"> Single cam</label><label><input type="radio" name="setup" value="Two cam"> Two cam</label><label><input type="radio" name="setup" value="Multi-camera"> Multi-camera</label><label><input type="radio" name="setup" value="Butuh rekomendasi" checked> Butuh rekomendasi</label>
-        </div></fieldset>
-        <fieldset><legend>Alat yang ingin dipakai</legend><div class="choices">
-          <label><input type="checkbox" name="gear" value="Mirrorless"> Mirrorless</label><label><input type="checkbox" name="gear" value="Camcorder HD"> Camcorder HD</label><label><input type="checkbox" name="gear" value="Cinema camera"> Cinema camera profesional</label><label><input type="checkbox" name="gear" value="GoPro"> GoPro</label>
-        </div></fieldset>
-        <label id="gopro-row" hidden>Hari pemakaian GoPro <input name="goproDays" type="number" min="1" max="45" disabled></label>
-      </section>
-      <section class="card" aria-labelledby="crew-title">
-        <h2 id="crew-title">Kru dan konsumsi</h2>
-        <div class="cols">
-          <label>Jumlah kru <input name="crew" type="number" min="1" max="150" placeholder="Kosongkan jika butuh rekomendasi"></label>
-          <label>Meal crew<select name="meal" required><option>Butuh rekomendasi</option><option>Beast yang mengurus</option><option>Disediakan klien</option><option>Tidak diperlukan</option></select></label>
-        </div>
-        <label id="meal-row" hidden>Jumlah makan per orang per hari<select name="mealsPerDay" disabled><option value="">Pilih jumlah makan</option><option value="1">1 kali</option><option value="2">2 kali</option><option value="3">3 kali</option></select></label>
-      </section>
-      <section class="card" aria-labelledby="contact-title">
-        <h2 id="contact-title">Kontak untuk penawaran</h2>
-        <div class="cols">
-          <label>Nama atau perusahaan<input name="client" maxlength="100" autocomplete="organization" required></label>
-          <label>Email untuk dihubungi<input name="email" type="email" maxlength="160" autocomplete="email" required></label>
-        </div>
-        <div class="actions"><button class="btn primary" type="submit">Kirim brief ke Beast</button></div>
-
-      </section>
-    </form>
+  <header><div class="wrap bar"><a class="logo" href="/" aria-label="Beast Studio"><img src="/beast.png" alt="Beast"> STUDIO</a><nav aria-label="Menu utama"><a href="#layanan">Layanan</a><a href="/checklist-alat.html">Checklist alat</a><a href="#kontak">Kontak</a></nav></div></header>
+  <main>
+    <section class="hero"><div class="wrap"><p class="place">STUDIO PRODUKSI VIDEO · SURABAYA</p>
+      <h1>Produksi video untuk<br>brand dan event.</h1>
+      <p>Dari konsep, pengambilan gambar, sampai editing final. Ceritakan video yang kamu butuhkan untuk mendapat penawaran dari Beast Studio.</p>
+      <div class="buttons"><a class="action" href="/brief-klien.html">Isi brief proyek <span aria-hidden="true">↗</span></a><a class="secondary" href="/checklist-alat.html">Checklist alat tim</a></div>
+    </div></section>
+    <section id="layanan" class="wrap block"><h2>Layanan studio</h2><div class="grid">
+      <article><h3>Company profile &amp; storytelling</h3><p>Profil perusahaan, cerita brand, testimoni, serta video destinasi dan perjalanan.</p></article>
+      <article><h3>Event &amp; aftermovie</h3><p>Dokumentasi grand opening, aktivasi brand, konferensi, dan rangkuman acara.</p></article>
+      <article><h3>Campaign &amp; konten digital</h3><p>Video kampanye, digital ads, konten kreatif untuk Reels dan TikTok, serta peluncuran produk.</p></article>
+      <article><h3>Editing &amp; subtitle</h3><p>Penyuntingan materi yang sudah tersedia, termasuk subtitle bahasa Indonesia dan Inggris sesuai brief.</p></article>
+    </div></section>
+    <section class="wrap production"><div><h2>Untuk tim produksi</h2><p>Isi nama proyek dan PIC, centang alat yang dibawa, lalu unduh PDF untuk mencatat alat keluar dan kembali di lokasi.</p></div><a class="action" href="/checklist-alat.html">Buka checklist alat</a></section>
   </main>
-  <footer class="frame">Beast Studio · Surabaya</footer>
-  <script>
-    const intake = document.querySelector('#intake');
-    function updateOptions() {
-      const gopro = intake.querySelector('[name="gear"][value="GoPro"]').checked;
-      const meals = intake.elements.meal.value === 'Beast yang mengurus';
-      document.querySelector('#gopro-row').hidden = !gopro;
-      intake.elements.goproDays.disabled = !gopro;
-      document.querySelector('#meal-row').hidden = !meals;
-      intake.elements.mealsPerDay.disabled = !meals;
-      intake.elements.mealsPerDay.required = meals;
-    }
-    intake.addEventListener('change', updateOptions);
-    window.addEventListener('pageshow', updateOptions);
-    updateOptions();
-  </script>
+  <footer id="kontak"><div class="wrap foot"><div><h2>Hubungi Beast Studio</h2><p>Jl. Bratang Perintis Gang 5 No. 47, Surabaya</p></div><div><a href="mailto:info.beastudio@gmail.com">info.beastudio@gmail.com</a><br><a href="tel:+6281333028280">0813 3302 8280</a></div></div></footer>
 </body>
 </html>

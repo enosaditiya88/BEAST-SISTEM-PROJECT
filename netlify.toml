@@ -1,2 +1,3 @@
 [build]
-  publish = "public"
+  command = "sh scripts/build-public.sh"
+  publish = "site"

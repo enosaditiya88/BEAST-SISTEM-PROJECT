@@ -16,7 +16,7 @@ Menu **Checklist alat** bisa menghasilkan PDF dari pilihan alat dan jumlah yang 
 
 ## Web publik di Netlify
 
-Hubungkan repo ini pada cabang `main`. Konfigurasi `netlify.toml` memilih folder `public` untuk website klien. Halaman utama menerima permintaan produksi. Editor, kalkulator, dan generator PDF berada di demo terpisah di `dist`.
+Hubungkan repo ini pada cabang `main`. Konfigurasi `netlify.toml` menjalankan `sh scripts/build-public.sh` untuk membuat folder publikasi `site`. Beranda memuat layanan dan kontak studio. Form permintaan ada di `/brief-klien.html` dan checklist untuk kru di `/checklist-alat.html`. Checklist memakai katalog contoh dan menyimpan pilihan per tab. Editor, kalkulator, dan PDF penawaran hanya ada dalam demo terpisah di `dist`. Untuk deploy manual, jalankan skrip di atas dan unggah folder `site`.
 
 Aktifkan **Forms → Enable form detection** pada proyek Netlify, lalu deploy ulang apabila pengaturan baru diaktifkan sesudah deploy awal. Pastikan formulir **brief-produksi** muncul di dashboard. Kirim satu brief contoh dari alamat live dan cocokkan isinya di **Forms → brief-produksi** sebelum membagikan tautan. Hak melihat kiriman mengikuti akses tim Netlify ke proyek tersebut.
 
